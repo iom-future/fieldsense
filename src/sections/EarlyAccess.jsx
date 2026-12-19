@@ -227,7 +227,7 @@ export default function EarlyAccess() {
             </p>
 
             <p className="early-header-elem mt-2 max-w-xl text-sm sm:text-base leading-relaxed text-muted/80">
-              Stay informed about FieldSense&apos;s progress and opportunities to get involved.
+              Stay informed about Acremira&apos;s progress and opportunities to get involved.
             </p>
 
             {/* Benefit Highlights */}
@@ -448,7 +448,7 @@ export default function EarlyAccess() {
 
                 {/* Supporting Privacy & Text Note */}
                 <p className="text-center text-xs leading-relaxed text-muted pt-1">
-                  Stay informed about FieldSense&apos;s progress and opportunities to get involved.
+                  Stay informed about Acremira&apos;s progress and opportunities to get involved.
                 </p>
               </form>
             </div>

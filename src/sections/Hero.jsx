@@ -56,7 +56,7 @@ export default function Hero() {
       ref={container}
       className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-forest-dark bg-cover bg-center md:bg-[center_35%]"
       style={{ backgroundImage: `url(${heroBg})` }}
-      aria-label="FieldSense Hero"
+      aria-label="Acremira Hero"
     >
       {/* Uniform background overlay for photo clarity and text readability */}
       <div className="absolute inset-0 bg-forest-dark/50" aria-hidden="true" />

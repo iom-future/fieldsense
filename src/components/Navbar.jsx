@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import { ArrowRight, ArrowUpRight, Menu, X } from 'lucide-react'
-import fieldsenseLogo from '../assets/fieldsense-logo.png'
+import AcremiraLogo from './AcremiraLogo.jsx'
 
 const NAV_LINKS = [
   { label: 'Features', href: '#features' },
@@ -139,12 +139,12 @@ export default function Navbar() {
               setIsSidebarOpen(false)
             }}
             className="group flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest rounded-full"
-            aria-label="FieldSense homepage"
+            aria-label="Acremira homepage"
           >
-            <img
-              src={fieldsenseLogo}
-              alt="FieldSense Logo"
-              className="h-11 sm:h-12 lg:h-13 w-auto object-contain transition-transform duration-150 group-hover:scale-105"
+            <AcremiraLogo
+              markClassName="h-7 w-7 sm:h-8 sm:w-8"
+              textClassName="text-xl sm:text-[22px]"
+              className="py-1.5 px-1 transition-transform duration-150 group-hover:scale-105"
             />
           </a>
 
@@ -307,10 +307,9 @@ export default function Navbar() {
                 {/* Header */}
                 <div className="flex items-center justify-between border-b border-line pb-4">
                   <div className="flex items-center">
-                    <img
-                      src={fieldsenseLogo}
-                      alt="FieldSense Logo"
-                      className="h-10 sm:h-12 w-auto object-contain"
+                    <AcremiraLogo
+                      markClassName="h-7 w-7 sm:h-8 sm:w-8"
+                      textClassName="text-xl sm:text-[22px]"
                     />
                   </div>
                   <button

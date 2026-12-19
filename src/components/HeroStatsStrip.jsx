@@ -50,7 +50,7 @@ export default function HeroStatsStrip() {
             </span>
           </div>
           <span className="text-[11px] font-medium text-muted">
-            FieldSense Intelligence Engine Preview
+            Acremira Intelligence Engine Preview
           </span>
         </div>
 

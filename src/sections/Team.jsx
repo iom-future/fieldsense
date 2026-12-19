@@ -176,7 +176,7 @@ export default function Team() {
         {/* Header Introduction */}
         <div className="mx-auto max-w-3xl text-center">
           <span className="team-header-elem inline-flex items-center gap-1.5 rounded-full border border-forest/15 bg-forest/5 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-forest">
-            THE PEOPLE BEHIND FIELDSENSE
+            THE PEOPLE BEHIND ACREMIRA
           </span>
 
           <h2
@@ -267,7 +267,7 @@ export default function Team() {
                   Agriculture is shaped by countless decisions, from understanding crop conditions to responding to changing weather. Yet useful information is not always easy to connect or act on.
                 </p>
                 <p>
-                  FieldSense was conceived around a simple idea: help farmers turn the information around them into clearer insights and more informed decisions.
+                  Acremira was conceived around a simple idea: help farmers turn the information around them into clearer insights and more informed decisions.
                 </p>
                 <p>
                   Our team brings together a shared interest in technology, problem-solving, and agriculture. We are building toward a future where useful agricultural intelligence can support farmers in the moments that matter.
@@ -280,7 +280,7 @@ export default function Team() {
                   Technology should solve real problems.
                 </p>
                 <p className="mt-1.5 text-xs text-muted sm:text-sm leading-relaxed">
-                  FieldSense connects observations, agricultural information, and practical insights to help farmers make better-informed decisions.
+                  Acremira connects observations, agricultural information, and practical insights to help farmers make better-informed decisions.
                 </p>
 
                 {/* Visual Flow: Real-world challenges → Thoughtful technology → Practical insights */}

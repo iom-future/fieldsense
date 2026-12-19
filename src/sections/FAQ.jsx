@@ -8,34 +8,34 @@ gsap.registerPlugin(useGSAP, ScrollTrigger)
 
 const FAQ_ITEMS = [
   {
-    question: 'What is FieldSense?',
+    question: 'What is Acremira?',
     answer:
-      'FieldSense is an agricultural intelligence platform designed to help farmers turn crop observations and agricultural data into practical insights.',
+      'Acremira is an agricultural intelligence platform designed to help farmers turn crop observations and agricultural data into practical insights.',
   },
   {
-    question: 'How does FieldSense work?',
+    question: 'How does Acremira work?',
     answer:
       'The platform aims to connect field observations with relevant agricultural information to help users better understand conditions and make informed decisions.',
   },
   {
-    question: 'Who is FieldSense for?',
+    question: 'Who is Acremira for?',
     answer:
-      'FieldSense is being designed primarily for smallholder and emerging commercial farmers, with potential value for agricultural advisors and partners.',
+      'Acremira is being designed primarily for smallholder and emerging commercial farmers, with potential value for agricultural advisors and partners.',
   },
   {
-    question: 'Is FieldSense available yet?',
+    question: 'Is Acremira available yet?',
     answer:
-      'FieldSense is currently in development. Join the early-access list to follow progress and learn when opportunities to try the platform become available.',
+      'Acremira is currently in development. Join the early-access list to follow progress and learn when opportunities to try the platform become available.',
   },
   {
-    question: 'Can FieldSense diagnose crop diseases?',
+    question: 'Can Acremira diagnose crop diseases?',
     answer:
-      'FieldSense aims to help users recognize potential crop issues and understand relevant information. Its ability to identify specific diseases or provide reliable diagnoses should not be assumed unless those capabilities are implemented and validated.',
+      'Acremira aims to help users recognize potential crop issues and understand relevant information. Its ability to identify specific diseases or provide reliable diagnoses should not be assumed unless those capabilities are implemented and validated.',
   },
   {
     question: 'How can I get involved?',
     answer:
-      'Join the early-access list to stay updated as FieldSense develops. Opportunities for collaboration can be explored as the project progresses.',
+      'Join the early-access list to stay updated as Acremira develops. Opportunities for collaboration can be explored as the project progresses.',
   },
 ]
 
@@ -128,7 +128,7 @@ export default function FAQ() {
           </h2>
 
           <p className="faq-header-elem mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg sm:leading-8">
-            Here&apos;s what you should know about FieldSense.
+            Here&apos;s what you should know about Acremira.
           </p>
         </div>
 

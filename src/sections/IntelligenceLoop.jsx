@@ -169,7 +169,7 @@ export default function IntelligenceLoop() {
         {/* Header Introduction */}
         <div className="mx-auto max-w-3xl text-center">
           <span className="loop-header-elem inline-flex items-center gap-1.5 rounded-full border border-leaf/30 bg-leaf/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-leaf">
-            THE FIELDSENSE PROCESS
+            THE ACREMIRA PROCESS
           </span>
 
           <h2

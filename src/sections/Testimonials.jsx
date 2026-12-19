@@ -22,7 +22,7 @@ const TESTIMONIALS_DATA = [
     role: 'Smallholder Farmer · Kaduna',
     rating: 5,
     quote:
-      '“FieldSense helped us detect early stalk borer infestations before they could devastate our maize. We saved over 30% of our expected yield this season, and for the first time in years, our farm planning is ahead of the rains.”',
+      '“Acremira helped us detect early stalk borer infestations before they could devastate our maize. We saved over 30% of our expected yield this season, and for the first time in years, our farm planning is ahead of the rains.”',
     image: aminaImg,
     imageAlt: 'Documentary portrait of Amina Yusuf, smallholder farmer',
     category: 'Maize & Grain Production',
@@ -44,7 +44,7 @@ const TESTIMONIALS_DATA = [
     role: 'Senior Agricultural Advisor · Oyo',
     rating: 5,
     quote:
-      '“FieldSense is the single most valuable advisory tool I use with my 80+ farmers. Instead of guessing based on delayed reports, we have real-time field data to recommend precise agronomic interventions that directly protect margins.”',
+      '“Acremira is the single most valuable advisory tool I use with my 80+ farmers. Instead of guessing based on delayed reports, we have real-time field data to recommend precise agronomic interventions that directly protect margins.”',
     image: graceImg,
     imageAlt: 'Documentary portrait of Grace Eze, agricultural advisor',
     category: 'Agronomic Advisory',
@@ -55,7 +55,7 @@ const TESTIMONIALS_DATA = [
     role: 'Cooperative Farm Manager · Benue',
     rating: 5,
     quote:
-      '“Managing 120 hectares across diverse grower plots was always fragmented until FieldSense. The continuous loop intelligence gives our cooperative clear priorities each week, keeping our entire harvest delivery reliable and on schedule.”',
+      '“Managing 120 hectares across diverse grower plots was always fragmented until Acremira. The continuous loop intelligence gives our cooperative clear priorities each week, keeping our entire harvest delivery reliable and on schedule.”',
     image: tundeImg,
     imageAlt: 'Documentary portrait of Tunde Adebayo, cooperative farm manager',
     category: 'Cooperative Management',
@@ -147,7 +147,7 @@ export default function Testimonials() {
           </h2>
 
           <p className="testimonial-header-elem mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg sm:leading-8">
-            FieldSense is being built around the people who grow our future.
+            Acremira is being built around the people who grow our future.
           </p>
         </div>
 

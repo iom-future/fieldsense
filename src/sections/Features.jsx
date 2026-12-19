@@ -153,7 +153,7 @@ export default function Features() {
                       <div className="mt-6 flex items-center gap-2 border-t border-line/70 pt-4">
                         <span className="h-2 w-2 rounded-full bg-leaf animate-pulse" />
                         <span className="text-xs font-medium text-muted">
-                          FieldSense Intelligence Layer
+                          Acremira Intelligence Layer
                         </span>
                       </div>
                     </div>

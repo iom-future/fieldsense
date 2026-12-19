@@ -1,4 +1,4 @@
-import fieldsenseLogo from '../assets/fieldsense-logo.png'
+import AcremiraLogo from '../components/AcremiraLogo.jsx'
 
 const EXPLORE_LINKS = [
   { label: 'Product', href: '#features' },
@@ -42,12 +42,12 @@ export default function Footer() {
             <a
               href="#hero"
               className="group inline-flex items-center rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
-              aria-label="FieldSense homepage, back to top"
+              aria-label="Acremira homepage, back to top"
             >
-              <img
-                src={fieldsenseLogo}
-                alt="FieldSense Logo"
-                className="h-18 sm:h-22 lg:h-24 w-auto object-contain transition-transform duration-150 group-hover:scale-105"
+              <AcremiraLogo
+                markClassName="h-9 w-9 sm:h-11 sm:w-11"
+                textClassName="text-2xl sm:text-[30px]"
+                className="transition-transform duration-150 group-hover:scale-105"
               />
             </a>
 
@@ -124,7 +124,7 @@ export default function Footer() {
         {/* Metadata & Copyright Row */}
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-white/80 sm:mt-8">
           <p>
-            &copy; {currentYear} FieldSense. All rights reserved.
+            &copy; {currentYear} Acremira. All rights reserved.
           </p>
           <p className="font-medium text-paper/75">
             Built for a more informed agricultural future.
@@ -138,7 +138,7 @@ export default function Footer() {
               aria-hidden="true"
               className="block mx-auto text-center font-heading text-[18.5vw] sm:text-[17vw] lg:text-[16vw] font-normal tracking-tight leading-[0.82] sm:leading-[0.78] text-transparent bg-clip-text bg-gradient-to-b from-white/20 via-leaf/25 to-leaf/5 select-none pointer-events-none translate-y-1 sm:translate-y-4 whitespace-nowrap"
             >
-              FieldSense
+              Acremira
             </span>
           </div>
         </div>
