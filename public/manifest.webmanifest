@@ -1,0 +1,16 @@
+{
+  "name": "Acremira | Predictive Agricultural & Crop Intelligence",
+  "short_name": "Acremira",
+  "description": "Acremira turns crop observations, local weather, and field data into predictive insights, helping farmers across Nigeria detect risks early and grow smarter.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F7F0",
+  "theme_color": "#174D35",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

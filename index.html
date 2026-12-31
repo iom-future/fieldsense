@@ -2,43 +2,184 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="%BASE_URL%sitemap.xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#174D35" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Acremira | Predictive Agricultural &amp; Crop Intelligence</title>
+    <meta name="title" content="Acremira | Predictive Agricultural &amp; Crop Intelligence" />
     <meta
       name="description"
-      content="Acremira is an agricultural intelligence platform helping farmers transform crop observations, local weather, and field data into predictive insights."
+      content="Acremira turns crop observations, local weather, and field data into predictive insights, helping farmers across Nigeria detect risks early and grow smarter."
     />
     <meta
       name="keywords"
-      content="Acremira, agricultural intelligence, crop intelligence, agronomy, farm decision support, predictive insights, field telemetry"
+      content="Acremira, agricultural intelligence, crop intelligence, precision agronomy, farm decision support, predictive insights, field telemetry, smallholder farming, Kaduna, Kaduna State, Nigeria agriculture, Nigerian agritech"
     />
     <meta name="author" content="Acremira" />
-    <meta name="theme-color" content="#174D35" />
+    <meta name="application-name" content="Acremira" />
+
+    <!-- Web Crawler & Indexing Directives -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://iom-future.github.io/fieldsense/" />
+
+    <!-- Regional & Geo SEO -->
+    <meta name="geo.region" content="NG-KD" />
+    <meta name="geo.placename" content="Kaduna, Kaduna State, Nigeria" />
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Acremira" />
-    <meta property="og:title" content="Acremira — Agricultural Intelligence" />
+    <meta property="og:url" content="https://iom-future.github.io/fieldsense/" />
+    <meta property="og:locale" content="en_NG" />
+    <meta property="og:title" content="Acremira | Predictive Agricultural &amp; Crop Intelligence" />
     <meta
       property="og:description"
-      content="Transform crop observations, local weather, and field data into predictive insights—helping farmers detect risks earlier and grow with confidence."
+      content="Grow With Foresight. Transform crop observations, local weather, and field data into predictive insights—helping farmers detect risks earlier and grow with confidence."
     />
+    <meta property="og:site_name" content="Acremira" />
+    <meta property="og:image" content="https://iom-future.github.io/fieldsense/og-preview.svg" />
+    <meta property="og:image:alt" content="Acremira — Predictive Agricultural &amp; Crop Intelligence Platform" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Acremira — Agricultural Intelligence" />
+    <meta name="twitter:url" content="https://iom-future.github.io/fieldsense/" />
+    <meta name="twitter:title" content="Acremira | Predictive Agricultural &amp; Crop Intelligence" />
     <meta
       name="twitter:description"
-      content="Transform crop observations, local weather, and field data into predictive insights—helping farmers detect risks earlier and grow with confidence."
+      content="Grow With Foresight. Transform crop observations, local weather, and field data into predictive insights—helping farmers detect risks earlier and grow with confidence."
     />
+    <meta name="twitter:image" content="https://iom-future.github.io/fieldsense/og-preview.svg" />
+    <meta name="twitter:image:alt" content="Acremira — Predictive Agricultural &amp; Crop Intelligence Platform" />
 
+    <!-- Google Fonts DNS Prefetch & Preconnect -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <title>Acremira — Agricultural Intelligence</title>
+
+    <!-- Schema.org Structured Data (Organization, WebSite, SoftwareApplication, FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://iom-future.github.io/fieldsense/#organization",
+            "name": "Acremira",
+            "url": "https://iom-future.github.io/fieldsense/",
+            "logo": "https://iom-future.github.io/fieldsense/favicon.svg",
+            "slogan": "Grow With Foresight.",
+            "description": "Agricultural intelligence platform helping smallholder and commercial farmers transform crop observations, local weather, and field data into predictive insights across Nigeria.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Plot 9, Ahmadu Bello Way, Central Business District",
+              "addressLocality": "Kaduna",
+              "addressRegion": "Kaduna State",
+              "postalCode": "800212",
+              "addressCountry": "NG"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://iom-future.github.io/fieldsense/#website",
+            "url": "https://iom-future.github.io/fieldsense/",
+            "name": "Acremira",
+            "description": "Transform crop observations, local weather, and field data into predictive insights—helping farmers detect risks earlier and grow with confidence.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://iom-future.github.io/fieldsense/#organization"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Acremira",
+            "url": "https://iom-future.github.io/fieldsense/",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Agricultural Intelligence & Farm Decision Support",
+            "operatingSystem": "Web-based",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Early Access Program"
+            },
+            "description": "Acremira transforms crop observations, local weather, and field data into predictive agricultural insights, helping farmers detect risks earlier and make more informed agronomic decisions.",
+            "creator": {
+              "@id": "https://iom-future.github.io/fieldsense/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Acremira?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Acremira is an agricultural intelligence platform designed to help farmers turn crop observations and agricultural data into practical insights."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Acremira work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The platform aims to connect field observations with relevant agricultural information to help users better understand conditions and make informed decisions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who is Acremira for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Acremira is being designed primarily for smallholder and emerging commercial farmers, with potential value for agricultural advisors and partners."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Acremira available yet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Acremira is currently in development. Join the early-access list to follow progress and learn when opportunities to try the platform become available."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can Acremira diagnose crop diseases?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Acremira aims to help users recognize potential crop issues and understand relevant information. Its ability to identify specific diseases or provide reliable diagnoses should not be assumed unless those capabilities are implemented and validated."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can I get involved?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Join the early-access list to stay updated as Acremira develops. Opportunities for collaboration can be explored as the project progresses."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 720px; margin: 40px auto; padding: 24px; font-family: sans-serif; color: #202820;">
+        <h1>Acremira — Predictive Agricultural &amp; Crop Intelligence</h1>
+        <p>Grow With Foresight. Acremira transforms crop observations, local weather, and field data into predictive insights—helping farmers detect risks earlier and make more informed agronomic decisions.</p>
+        <p>Address: Plot 9, Ahmadu Bello Way, Central Business District, Kaduna, Kaduna State, 800212, Nigeria.</p>
+        <p>Please enable JavaScript to experience the full interactive Acremira platform.</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

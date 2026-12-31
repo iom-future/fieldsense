@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iom-future.github.io/fieldsense/sitemap.xml

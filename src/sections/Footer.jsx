@@ -1,4 +1,8 @@
+import { MapPin } from 'lucide-react'
 import AcremiraLogo from '../components/AcremiraLogo.jsx'
+
+const OFFICE_ADDRESS =
+  'Plot 9, Ahmadu Bello Way, Central Business District, Kaduna, Kaduna State, 800212, Nigeria'
 
 const EXPLORE_LINKS = [
   { label: 'Product', href: '#features' },
@@ -54,6 +58,14 @@ export default function Footer() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
               Agricultural intelligence to help farmers make more informed decisions.
             </p>
+
+            <address className="not-italic mt-4 flex max-w-sm items-start gap-2.5 text-xs leading-relaxed text-ink/80">
+              <MapPin
+                className="mt-0.5 h-4 w-4 shrink-0 text-forest"
+                aria-hidden="true"
+              />
+              <span>{OFFICE_ADDRESS}</span>
+            </address>
           </div>
 
           {/* Navigation Columns */}

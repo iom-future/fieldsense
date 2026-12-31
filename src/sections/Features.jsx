@@ -162,7 +162,7 @@ export default function Features() {
                     <div className="relative md:col-span-6 lg:col-span-7 h-52 sm:h-64 md:h-full min-h-[220px] overflow-hidden bg-forest-dark">
                       <img
                         src={feature.image}
-                        alt={feature.title}
+                        alt={`${feature.title} — ${feature.tag}`}
                         className="h-full w-full object-cover object-center"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent md:hidden" />
